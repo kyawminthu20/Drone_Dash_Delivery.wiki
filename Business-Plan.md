@@ -1,6 +1,6 @@
 ![](https://cdn.cp.adobe.io/content/2/dcx/7c0657d4-3f03-4ea9-abc3-637a31a4711a/rendition/preview.jpg/version/4/format/jpg/dimension/width/size/1200)
-## A. Company Name
-DroneDash
+## A. DroneDash
+Logistic tech company focusing on solving last-mile delivery efficiency. 
 ## B. Long-Term Vision Statement
 ### **1.  What are the goals?**
 Our company goal is to blend our advanced technological innovation D^3 bots in the delivery sector and bring the whole delivery experience to a new level. Along with providing the fastest, safest, and most efficient delivery service to our users, we aim to utilize green energy and make the world a better place to live.
