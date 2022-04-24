@@ -47,23 +47,8 @@
 
 # B. Priorities
 
-## First Priority: Getting a prototype to apply for a permit to operate
-
-### 1. Market Research (Gathering Information) - Load Capacity, Range Capacity, and competitors
-### 2. Initial Phase 
-<br/> a. Safety Test
-<br/> b. Load Test
-<br/> c. Range Test
-### 3. Getting a permit
-### 4. Getting Business Partner
-
-
-
-
-
-
-
-
-
-
-
+## We have set our main priorities to Four steps based on Tesla electric car development process.
+### <br/> First priority is to get the information based on market requirements (market research). This information is necessary to define our test specifications. Localized information is also necessary (e.g Castro Valley geography and Fremont Geography are different). To ensure that our project makes sense financially, we also conducted market research on the area we intended to operate.
+### <br/> The second priority is to get our prototype ready. This step is important too. We need to get a license to operate from the local and federal authorities. For the authorities to witness the operation of the Drones, we need to make sure our prototype Drones are ready and tested (Refer to Initial Phase).
+### <br/> The third priority is to get a permit from authorities (Local Authority - county and city). Some areas will need a permit from the Federal Aviation Authority. We have hired a consultant to make sure that our drones are capable of all the requirements of FAA-approved drones.
+### <br/> The fourth Priority is to get a business partner to operate. We are willing to work with any business partner as long as the business is legal. Working with a business partner is a form of endorsing our operation.
