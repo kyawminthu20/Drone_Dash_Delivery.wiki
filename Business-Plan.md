@@ -15,16 +15,19 @@ With our service’s help, users can now enjoy the facility of fastest delivery 
 Our startup is planning to outreach to e-commerce (Amazon, Walmart, etc.) and food ordering platforms (Door Dash, UberEats, Swiggy, etc.) to utilize our platform for delivering their products to customers. In terms of raising funds for our startup, we plan to approach the giant tech lead venture capitalists, Index Ventures, and Institutional Venture Partners. We decided to set up various booths at the trade show event scheduled in Las Vegas by the end of December. Additionally, By keeping the vision of Advertising our startup, we planned to become a supporting partner of various hackathons going to be held in Northern California going January 2023.
 ## D. Team
 **TYLER - CEO**
+<br/>![Tyler Image](https://cdn.cp.adobe.io/content/2/dcx/6c010129-a8a8-4e2a-8897-e06cab2a693f/rendition/preview.jpg/version/1/format/jpg/dimension/width/size/1200)
 <br/> Tyler was appointed to the current role as CEO due to his unchallenged dedication to the company. He brings his extensive experience in helping and directing part manufacturers to Drone Dash Delivery. He also negotiates agreements and legal contracts.
 <br/>
 <br/>**TANISHIQ - CTO**
+<br/>![Tanishq Image](https://cdn.cp.adobe.io/content/2/dcx/d2b1a7d3-b2ed-4845-965a-6c23082c57aa/rendition/preview.jpg/version/2/format/jpg/dimension/width/size/1200)
 <br/>Tanishq is the Chief Technology Officer at Drone Dash Delivery, where he has been responsible for the evolution and growth of our D^3 drones. He has extensive knowledge in various facets of engineering including aerodynamics and software engineering.
 <br/>
-![Kyaw Image](https://express.adobe.com/post/SXVuKV6zPJDL1/)
-<br/>K**YAW - CBO**
+<br/>**KYAW - CBO**
+<br/>![Kyaw Image](https://cdn.cp.adobe.io/content/2/dcx/1e5f26b1-2415-477e-89cb-cace127ca3ed/rendition/preview.jpg/version/3/format/jpg/dimension/width/size/1200)
 <br/>Kyaw has 20 years of experience in Electrical and control system design. He is responsible for solving the challenge of electrical and mechanical components.
 <br/>
 <br/>**GHAZI - COO**
+<br/>![Ghazi Image](https://cdn.cp.adobe.io/content/2/dcx/a773030c-df95-49d0-b2ee-239c4fbced30/rendition/preview.jpg/version/1/format/jpg/dimension/width/size/1200)
 <br/>Ghazi is the Operation Leader, he is in charge of the operation. He is responsible for delivering the project on time and efficiently. He sets goals for other departments and organizes objectives, looks over the technology used to improve products and services for the company.
 
 
