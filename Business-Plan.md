@@ -12,7 +12,7 @@ Our startup exhibits the ability to bring a massive revolution in the traditiona
 ### Our startup value in customer’s life
 With our service’s help, users can now enjoy the facility of fastest delivery one has ever achieved. Now they enjoy their ordered hot meal without worrying about the long delivery time; they can also enjoy sending or receiving a package in the shortest period. 
 ## C. External opportunities that exist 
-Our startup is planning to outreach to e-commerce (amazon, Walmart e-commerce, etc.) and food ordering platforms (Door Dash, UberEats, Swiggy, etc.) to utilize our platform for delivering their products to customers. In terms of raising funds for our startup, we plan to approach the giant tech lead venture capitalists, Index Ventures, and Institutional Venture Partners. We decided to set up various booths at the trade show event scheduled in Las Vegas by the end of December. Additionally, By keeping the vision of Advertising our startup, we planned to become a supporting partner of various hackathons going to be held in Northern California going January 2023.
+Our startup is planning to outreach to e-commerce (Amazon, Walmart, etc.) and food ordering platforms (Door Dash, UberEats, Swiggy, etc.) to utilize our platform for delivering their products to customers. In terms of raising funds for our startup, we plan to approach the giant tech lead venture capitalists, Index Ventures, and Institutional Venture Partners. We decided to set up various booths at the trade show event scheduled in Las Vegas by the end of December. Additionally, By keeping the vision of Advertising our startup, we planned to become a supporting partner of various hackathons going to be held in Northern California going January 2023.
 
 
 
