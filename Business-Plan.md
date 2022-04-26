@@ -20,6 +20,7 @@ Our startup is planning to outreach to e-commerce (Amazon, Walmart, etc.) and fo
 <br/>**TANISHIQ - CTO**
 <br/>Tanishq is the Chief Technology Officer at Drone Dash Delivery, where he has been responsible for the evolution and growth of our D^3 drones. He has extensive knowledge in various facets of engineering including aerodynamics and software engineering.
 <br/>
+![Kyaw Image](https://express.adobe.com/post/SXVuKV6zPJDL1/)
 <br/>K**YAW - CBO**
 <br/>Kyaw has 20 years of experience in Electrical and control system design. He is responsible for solving the challenge of electrical and mechanical components.
 <br/>
