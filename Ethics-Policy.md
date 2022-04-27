@@ -1,5 +1,5 @@
 ![](https://cdn.cp.adobe.io/content/2/dcx/7c0657d4-3f03-4ea9-abc3-637a31a4711a/rendition/preview.jpg/version/4/format/jpg/dimension/width/size/1200)
-### Core Items   
+# Core Items   
 ## A. Safety First 
 The safety of the public is the first goal to meet in every step of the project phase. This is the reason that Safety is our first goal in every policy of our company. The technology development team uses the strictest test methods to make sure that our drones are working without any possible chance of collision. Simulations in every possible environment were done at every iteration of the project. At the same time, we have tested according to the highest standard of the Federal Aviation Administration.
  ## B. Be Environmentally Responsible
@@ -13,7 +13,7 @@ We believe that getting confidence from the public and authority is an ongoing e
  ## F. Peaceful Purpose
 The technology we develop is to accommodate the last-mile delivery of commercial commodities. And we intend to make sure it is only for peaceful purposes. While we make sure that our drones are secured with both physical and software level firewalls, we also added features that there is a two-way verified path with the users to consent.  
   
-### Board  
+# Board  
 Tim Cook - Timothy Donald Cook is an American business executive who has been the chief executive officer of Apple Inc. since 2011. We have invited Tim Cook as an honorary board member based on his diverse background and leadership experiences.  
   
 Jordan Peterson - Jordan Bernt Peterson is a Canadian clinical psychologist, YouTube personality, author, and a professor emeritus at the University of Toronto. We have invited Jordan Peterson to have an open minded opinion on our company culture.  
