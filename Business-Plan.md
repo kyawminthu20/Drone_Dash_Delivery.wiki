@@ -16,7 +16,7 @@ Our startup is planning to outreach to e-commerce (Amazon, Walmart, etc.) and fo
 ## D. Team
 **TYLER - CEO**
 <br/>![Tyler Image](https://cdn.cp.adobe.io/content/2/dcx/6c010129-a8a8-4e2a-8897-e06cab2a693f/rendition/preview.jpg/version/1/format/jpg/dimension/width/size/1200)
-<br/> Tyler was appointed to the current role as CEO due to his unchallenged dedication to the company. He brings his extensive experience in helping and directing part manufacturers to Drone Dash Delivery. He also negotiates agreements and legal contracts.
+<br/> Tyler was appointed to the current role as CEO due to his unchallenged dedication to the company. He is a Cambodian-American who went to school at Cal State University East Bay studying Computer Science. Tyler is currently a student and will be graduating soon. He has extensive experience in helping and directing part manufacturers to Drone Dash Delivery since he has worked in manufacturing before. Tyler's strength is being able to network well and create better opportunities for the company. He handles all legal aspects of the companies, such as dealing with contracts and deals.
 <br/>
 <br/>**TANISHIQ - CTO**
 <br/>![Tanishq Image](https://cdn.cp.adobe.io/content/2/dcx/d2b1a7d3-b2ed-4845-965a-6c23082c57aa/rendition/preview.jpg/version/2/format/jpg/dimension/width/size/1200)
