@@ -16,11 +16,11 @@ Our startup is planning to outreach to e-commerce (Amazon, Walmart, etc.) and fo
 ## D. Team
 **TYLER - CEO**
 <br/>![Tyler Image](https://cdn.cp.adobe.io/content/2/dcx/6c010129-a8a8-4e2a-8897-e06cab2a693f/rendition/preview.jpg/version/1/format/jpg/dimension/width/size/1200)
-<br/> Tyler was appointed to the current role as CEO due to his unchallenged dedication to the company. He is a Cambodian-American who went to school at Cal State University East Bay studying Computer Science. Tyler is currently a student and will be graduating soon. He has extensive experience in helping and directing part manufacturers to Drone Dash Delivery since he has worked in manufacturing before. Tyler's strength is being able to network well and create opportunities for the DroneDash. He handles all legal aspects of the company, such as dealing with contracts and deals.
+<br/> Tyler was appointed to the current role as CEO due to his unchallenged dedication to the company. He is a Cambodian-American who grew up with programming. He knows C++, Javascript, HTML and PHP.  He has extensive experience in helping and directing part manufacturers to Drone Dash Delivery since he has worked in manufacturing before. Tyler's strength is being able to network well and create opportunities for the DroneDash. He handles all legal aspects of the company, such as dealing with contracts and deals.
 <br/>
 <br/>**TANISHIQ - CTO**
 <br/>![Tanishq Image](https://cdn.cp.adobe.io/content/2/dcx/d2b1a7d3-b2ed-4845-965a-6c23082c57aa/rendition/preview.jpg/version/2/format/jpg/dimension/width/size/1200)
-<br/>Tanishq is the Chief Technology Officer at Drone Dash Delivery, where he has been responsible for the evolution and growth of our D^3 drones. He has extensive knowledge in various facets of engineering including aerodynamics and software engineering.
+<br/>Tanishq is the Chief Technology Officer at Drone Dash Delivery, where he has been responsible for the evolution and growth of our D^3 drones. He was the leader of the robotics team at his high school, and currently works in android and iOS development. Tanishq is very familiar with Python, C++ and Java. He has extensive knowledge in various facets of engineering including aerodynamics and software engineering.
 <br/>
 <br/>**KYAW - CBO**
 <br/>![Kyaw Image](https://cdn.cp.adobe.io/content/2/dcx/1e5f26b1-2415-477e-89cb-cace127ca3ed/rendition/preview.jpg/version/3/format/jpg/dimension/width/size/1200)
